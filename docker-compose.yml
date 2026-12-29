@@ -1,0 +1,11 @@
+services:
+  log-anomaly-detector:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      LOG_ANOMALY_LOG_LEVEL: INFO
+    volumes:
+      - detector-data:/data
+volumes:
+  detector-data:
