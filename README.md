@@ -61,6 +61,8 @@ PYTHONPATH=src python -m unittest discover -s tests -v   # or: make test
 docker compose up --build                                # API on :8080
 ```
 
+Docker build and run verified Dec 29, 2026: image `williekay/log-anomaly-detector:local` built from this Dockerfile and the container health endpoint returned 200.
+
 Configuration is env vars (`LOG_ANOMALY_*`, see `.env.example`) or a JSON
 file (`LOG_ANOMALY_CONFIG_FILE`), validated at startup: a bad port or an
 impossible baseline combination fails fast with a typed `ConfigError`
